@@ -188,6 +188,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, #cover:focus-visible
 .card .name { font-size: min(12.1vw, 58.3px); font-size: 13.5cqw; color: var(--maroon); line-height: 1.05; }
 .card .weds { font-size: min(4.5vw, 21.6px); font-size: 5cqw; line-height: 1; }
 .card .small { font-size: min(4.2vw, 20.3px); font-size: 4.7cqw; font-weight: 600; }
+.card .rel { display: block; font-style: italic; font-weight: 500; font-size: min(3.8vw, 18.2px); font-size: 4.2cqw; line-height: 1.2; color: var(--gold-d); }
 .card .rule { height: 1px; width: 30%; margin: min(.9vw, 4.3px) auto; margin: 1cqw auto; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
 
 /* ---------- Countdown ---------- */
