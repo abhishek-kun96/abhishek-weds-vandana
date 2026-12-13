@@ -117,7 +117,8 @@
     fetch(RSVP_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(res.value),
+      // vandana.html marks its body data-side="vandana" so the backend files it on her sheet
+      body: JSON.stringify(Object.assign({ side: body.getAttribute('data-side') || '' }, res.value)),
       signal: abort.signal
     }).then(function (r) {
       if (!r.ok) throw new Error('http ' + r.status);
